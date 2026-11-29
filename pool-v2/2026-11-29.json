@@ -810,5 +810,47 @@
     "time_hkt": "09:00",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261129_059",
+    "date": "2026-11-29",
+    "headline_zh": "五招充電錯誤影響手機電池壽命",
+    "headline_en": "5 charging mistakes that could ruin your phone's battery life",
+    "summary_zh": "手機電池壽命受影響，專家指出五種常見充電錯誤。 improper 充電 habits 如過充電、頻頻循環或忽正確溫度，導致電池容量減少。避免這些錯誤可延長電池使用壽命，節省更換費用。正確充電策略，如充至滿容量，確保穩定電池狀態，延長電池壽命。",
+    "category": "hardware",
+    "score": 6,
+    "source": "Engadget",
+    "source_url": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
+    "time_hkt": "12:00",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261129_060",
+    "date": "2026-11-29",
+    "headline_zh": "機械鍵盤與膜鍵盤優劣分析",
+    "headline_en": "The pros and cons of using mechanical vs. membrane keyboards",
+    "summary_zh": "此文章探討機械鍵盤與膜鍵盤之優與劣，指出機械鍵盤具備某些優勢，但兩者各有其 strengths。最佳選擇取視於用戶需求，並非絕對優勝。內容旨在提供客選比較，幫助使用者評估適合性，並無涉及新技術開發或重大行業變動，乃一般產品評評內容。",
+    "category": "software",
+    "score": 5,
+    "source": "Engadget",
+    "source_url": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/",
+    "time_hkt": "12:00",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261129_061",
+    "date": "2026-11-29",
+    "headline_zh": "黑五優惠精選鍵盤型品牌於黑五期間推出優惠其產品是市場中最優質鍵盤型眾多選品牌型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型",
+    "headline_en": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)",
+    "summary_zh": "黑五優惠精選鍵盤型品牌於黑五期間推出優惠其產品是市場中最優質鍵盤型眾多選品牌型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型型",
+    "category": "general",
+    "score": 5,
+    "source": "Wired",
+    "source_url": "https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/",
+    "time_hkt": "12:00",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
