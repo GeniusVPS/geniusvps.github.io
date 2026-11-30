@@ -908,5 +908,19 @@
     "time_hkt": "12:00",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261130_066",
+    "date": "2026-11-30",
+    "headline_zh": "黃仁俊出席國會聽聽 AI 芯片監管",
+    "headline_en": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+    "summary_zh": "AI 芯片製造公司掌員黃仁俊（Jensen Huang）即將出席美國國會 hearings，面對 lawmakers 詢問。此事件關 AI 產業監管及科技企業責任，影響業界及公眾。黃仁俊作為公司代表，需回答關於 AI 發展、安全及責任等問題。此 hearings 關 AI 產業監管及科技企業責任，影響業界及公眾。黃仁俊作為公司代表，需回答關於 AI 發展、安全及責任等問題。此 hearings 關 AI 產業監管及科技企業責任，影響業界及公眾。黃仁俊作為公司代表，需回答關於 AI 發展、安全及責任等問題。此 hearings 關 AI 產業監管及科技企業責任，影響業界及公眾。黃仁俊作為公司代表",
+    "category": "ai",
+    "score": 7,
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+    "time_hkt": "15:00",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
