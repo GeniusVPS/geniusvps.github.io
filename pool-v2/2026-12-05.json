@@ -1160,5 +1160,33 @@
     "time_hkt": "15:00",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261205_084",
+    "date": "2026-12-05",
+    "headline_zh": "Anthropic investor warns of 'human extinction' threat from AI",
+    "headline_en": "Anthropic investor warns of 'human extinction' threat from AI",
+    "summary_zh": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must ",
+    "category": "general",
+    "score": 5,
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+    "time_hkt": "18:00",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261205_085",
+    "date": "2026-12-05",
+    "headline_zh": "Meet the face behind a viral AI chatbot",
+    "headline_en": "Meet the face behind a viral AI chatbot",
+    "summary_zh": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
+    "category": "general",
+    "score": 5,
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+    "time_hkt": "18:00",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
