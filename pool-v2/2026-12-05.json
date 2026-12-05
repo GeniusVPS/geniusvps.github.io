@@ -1104,5 +1104,47 @@
     "time_hkt": "09:00",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261205_080",
+    "date": "2026-12-05",
+    "headline_zh": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "headline_en": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "summary_zh": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "category": "general",
+    "score": 5,
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "time_hkt": "12:00",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261205_081",
+    "date": "2026-12-05",
+    "headline_zh": "Into which trinitarian heresy hath ye fallen?",
+    "headline_en": "Into which trinitarian heresy hath ye fallen?",
+    "summary_zh": "Article URL: https://blesswrong.com\nComments URL: https://news.ycombinator.com/item?id=50764235\nPoints: 401\n# Comments: 309",
+    "category": "general",
+    "score": 5,
+    "source": "Hacker News Best",
+    "source_url": "https://blesswrong.com",
+    "time_hkt": "12:00",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261205_082",
+    "date": "2026-12-05",
+    "headline_zh": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "headline_en": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "summary_zh": "Article URL: https://cleanyour.tv\nComments URL: https://news.ycombinator.com/item?id=50762368\nPoints: 441\n# Comments: 160",
+    "category": "general",
+    "score": 5,
+    "source": "Hacker News Best",
+    "source_url": "https://cleanyour.tv",
+    "time_hkt": "12:00",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
