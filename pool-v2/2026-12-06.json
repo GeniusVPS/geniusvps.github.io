@@ -852,5 +852,33 @@
     "time_hkt": "12:00",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261206_062",
+    "date": "2026-12-06",
+    "headline_zh": "RSS Still Works",
+    "headline_en": "RSS Still Works",
+    "summary_zh": "Article URL: https://toolbox.rss.here.now/\nComments URL: https://news.ycombinator.com/item?id=50778105\nPoints: 301\n# Comments: 101",
+    "category": "general",
+    "score": 5,
+    "source": "Hacker News Best",
+    "source_url": "https://toolbox.rss.here.now/",
+    "time_hkt": "15:00",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261206_063",
+    "date": "2026-12-06",
+    "headline_zh": "Yes, P-256 is probably cooked",
+    "headline_en": "Yes, P-256 is probably cooked",
+    "summary_zh": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/\nComments URL: https://news.ycombinator.com/item?id=50775795\nPoints: 288\n# Comments:",
+    "category": "general",
+    "score": 5,
+    "source": "Hacker News Best",
+    "source_url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+    "time_hkt": "15:00",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
