@@ -726,5 +726,47 @@
     "time_hkt": "09:00",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261207_053",
+    "date": "2026-12-07",
+    "headline_zh": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+    "headline_en": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+    "summary_zh": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, includ",
+    "category": "general",
+    "score": 5,
+    "source": "The Verge",
+    "source_url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+    "time_hkt": "12:00",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261207_054",
+    "date": "2026-12-07",
+    "headline_zh": "Why it's important to change your PC's thermal paste (and how to know it's time)",
+    "headline_en": "Why it's important to change your PC's thermal paste (and how to know it's time)",
+    "summary_zh": "One of your PC&#39;s most overlooked maintenance tasks can have a bigger impact than you might think, leading to costly repairs and a lot of headache ",
+    "category": "general",
+    "score": 5,
+    "source": "Engadget",
+    "source_url": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
+    "time_hkt": "12:00",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261207_055",
+    "date": "2026-12-07",
+    "headline_zh": "What is screen discoloration and can it be fixed?",
+    "headline_en": "What is screen discoloration and can it be fixed?",
+    "summary_zh": "Tired of looking at a screen that&#39;s tinted yellow or pink? It&#39;s time to run some diagnostics to see if it&#39;s the display or something in yo",
+    "category": "general",
+    "score": 5,
+    "source": "Engadget",
+    "source_url": "https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/",
+    "time_hkt": "12:00",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
