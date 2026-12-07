@@ -768,5 +768,19 @@
     "time_hkt": "12:00",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261207_056",
+    "date": "2026-12-07",
+    "headline_zh": "Microsoft UAE’s Amr Kamel: AI must run across entire organisations",
+    "headline_en": "Microsoft UAE’s Amr Kamel: AI must run across entire organisations",
+    "summary_zh": "Microsoft wants UAE companies to run AI across whole organisations, not in isolated projects, Microsoft UAE’s managing director told TNW. Amr Kamel an",
+    "category": "general",
+    "score": 5,
+    "source": "The Next Web",
+    "source_url": "https://thenextweb.com/news/microsoft-uae-amr-kamel-interview-gitex-2026",
+    "time_hkt": "15:00",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
