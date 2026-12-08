@@ -1356,5 +1356,19 @@
     "time_hkt": "12:00",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261208_098",
+    "date": "2026-12-08",
+    "headline_zh": "French quantum startup Quobly raises €25M more and eyes a 2030 stock market listing",
+    "headline_en": "French quantum startup Quobly raises €25M more and eyes a 2030 stock market listing",
+    "summary_zh": "French quantum computing startup Quobly has raised another €25M, taking its Series A round to €140M, and is considering stock market listings in the U",
+    "category": "general",
+    "score": 5,
+    "source": "The Next Web",
+    "source_url": "https://thenextweb.com/news/quobly-25m-series-a-extension",
+    "time_hkt": "15:00",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
