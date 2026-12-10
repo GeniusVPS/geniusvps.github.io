@@ -78,7 +78,7 @@ def load_llm_config():
     if base_url and "/v1/chat/completions" not in base_url:
         api_key_url = f"{base_url}/v1/chat/completions"
     else:
-        api_key_url = base_url or "http://127.0.0.1:1234/v1/chat/completions"
+        api_key_url = base_url or "http://127.0.0.1:8090/v1/chat/completions"
 
     if api_key:
         print(f"  ✅ LLM API key 已載入 ({api_key[:8]}...)")
@@ -103,8 +103,8 @@ LLM_REQUEST_TIMEOUT = LLM_CONFIG["llm_timeout"]
 LLM_NO_THINK = LLM_CONFIG["llm_no_think"]
 
 # 本地 LM Studio API (fallback)
-LOCAL_LLM_API = "http://localhost:1234/v1/chat/completions"
-LOCAL_LLM_MODEL = "qwen2.5-7b-instruct-mlx"   # 舊值 nemotron-3-nano-omni 唔存在 → 必定 HTTPError
+LOCAL_LLM_API = "http://127.0.0.1:8090/v1/chat/completions"
+LOCAL_LLM_MODEL = "qwen4-35b-a3b"   # 舊值 nemotron-3-nano-omni 唔存在 → 必定 HTTPError
 LOCAL_LLM_KEY = "lm-studio"
 LOCAL_LLM_MAX_TOKENS = 2000
 LOCAL_LLM_TIMEOUT = 120
