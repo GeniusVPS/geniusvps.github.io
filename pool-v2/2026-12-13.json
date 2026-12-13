@@ -628,5 +628,19 @@
     "time_hkt": "15:05",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261213_046",
+    "date": "2026-12-13",
+    "headline_zh": "生命起源研究或長期提問方向錯誤 科學家盼突破",
+    "headline_en": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
+    "summary_zh": "生命起源研究長期以來的核心提問方向可能存在根本性偏差。有專家指出，科學領域正經歷關鍵危機時刻，而這種危機往往正是重大突破來臨的契機。與會研究者呼籲學術界重新審視關於生命如何從無機物質中誕生的基本假設，考慮是否存在更合適的研究框架，以推動這門古老學科取得實質性進展。",
+    "category": "general",
+    "score": 5,
+    "source": "Wired",
+    "source_url": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
+    "time_hkt": "18:05",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
