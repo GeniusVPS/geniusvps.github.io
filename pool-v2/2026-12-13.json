@@ -600,5 +600,33 @@
     "time_hkt": "12:05",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261213_044",
+    "date": "2026-12-13",
+    "headline_zh": "OpenAI 拓展黎曼假設證明通過 Lean 形式化驗證",
+    "headline_en": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "summary_zh": "OpenAI發表嘅拓展黎曼假設（Extended Riemann Hypothesis）證明已通過Lean定理驗證器檢查，呢個數論領域重大突破引起學術界廣泛關注。該證明由MIT學者Drew Sutherland公開，並上載至相關網站。呢條新聞喺Hacker News獲得308個點讚同170條評論，反映科技社羣對AI輔助數學研究嘅高度興趣。形式化驗證通過意味住證明過程可被機器逐步核實，大幅提升結果可信度。",
+    "category": "ai",
+    "score": 7,
+    "source": "Hacker News Best",
+    "source_url": "https://math.mit.edu/~drew/erh/",
+    "time_hkt": "15:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261213_045",
+    "date": "2026-12-13",
+    "headline_zh": "VEYRA Capital 風險投資組合涵蓋跨領域業務",
+    "headline_en": "Inside VEYRA Capital with Konstantin Katsev",
+    "summary_zh": "風險投資公司VEYRA Capital的投資組合涵蓋物業管理、流動單車維修、建築機械人及人工智能採購等多個領域。該公司合夥人Konstantin Katsev解釋其投資理念，強調各業務均以客戶需求為核心，並分享他評估創辦人的準則，以及VEYRA如何與被投資企業合作，構建跨領域的投資生態系統。",
+    "category": "business",
+    "score": 4,
+    "source": "The Next Web",
+    "source_url": "https://thenextweb.com/news/inside-veyra-capital-konstantin-katsev",
+    "time_hkt": "15:05",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
