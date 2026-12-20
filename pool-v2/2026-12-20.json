@@ -432,5 +432,47 @@
     "time_hkt": "09:05",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261220_032",
+    "date": "2026-12-20",
+    "headline_zh": "開發者分享減省 Claude API 費用方法引發熱議",
+    "headline_en": "Don't pay Claude API rates",
+    "summary_zh": "有開發者撰寫文章介紹如何降低Anthropic旗下Claude大語言模型API嘅使用成本，文章發布後迅速喺科技社羣引起廣泛討論，於Hacker News平臺獲得超過500個評分及235條留言回應。文章主要探討唔同嘅策略同技巧嚟優化API開支，對依賴Claude模型嘅開發者同企業具有一定參考價值，反映業界對AI模型使用成本嘅高度關注。",
+    "category": "ai",
+    "score": 5,
+    "source": "Hacker News Best",
+    "source_url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "time_hkt": "12:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261220_033",
+    "date": "2026-12-20",
+    "headline_zh": "鋰離子電池使用須知：九個切勿觸犯的安全禁忌",
+    "headline_en": "9 things you should never do with lithium-ion batteries",
+    "summary_zh": "鋰離子電池已廣泛應用於智能手機、筆記型電腦及各類電子產品，但若使用不當，可能引發過熱甚至火警等嚴重危險。本文整理出九個用家切勿觸犯的禁忌，涵蓋充電方式、存放環境及物理損壞等方面，提醒用戶正確處理同保養電池，以保障個人安全同延長設備使用壽命。瞭解這些基本常識，有助減低日常使用中發生意外的風險。",
+    "category": "hardware",
+    "score": 4,
+    "source": "Engadget",
+    "source_url": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/",
+    "time_hkt": "12:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261220_034",
+    "date": "2026-12-20",
+    "headline_zh": "影評：《沙丘》三部曲終章成就科幻影史經典",
+    "headline_en": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+    "summary_zh": "《沙丘》第三集作為三部曲嘅終章，成功為呢套科幻史詩留下輝煌句號。影評指出，電影整體氛圍營造出色，視覺效果同敘事節奏均維持系列一貫高水準。不過，影評同時提醒觀眾，劇情方面存在明顯矛盾同漏洞，主角保羅·厄崔迪角色弧光嘅發展亦值得商榷。建議觀眾享受電影嘅感官體驗嘅同時，唔好過分深究劇情邏輯。總括而言，《沙丘》三部曲已奠定其作為科幻電影史上經典地位。",
+    "category": "general",
+    "score": 4,
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+    "time_hkt": "12:05",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
