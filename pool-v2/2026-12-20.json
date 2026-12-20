@@ -488,5 +488,33 @@
     "time_hkt": "15:05",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261220_036",
+    "date": "2026-12-20",
+    "headline_zh": "DeepSeek v4.1 Flash 模型推理速度達每秒 812 個標記",
+    "headline_en": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "summary_zh": "雲端計算服務商推出DeepSeek v4.1 Flash模型（版本1214）的推理服務，宣稱以每秒812個標記（token）的速度運行，並標榜為市場上最便宜且最快的無審查版本。該消息在技術社羣引發熱議，討論超過160條留言。此模型主打高速推理及較低的審查限制，吸引開發者關注，但實際效能及審查範圍仍有待驗證。",
+    "category": "ai",
+    "score": 5,
+    "source": "Hacker News Best",
+    "source_url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "time_hkt": "18:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261220_037",
+    "date": "2026-12-20",
+    "headline_zh": "《沙丘》宇宙禁用 AI 武器 對現實具警示意義",
+    "headline_en": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+    "summary_zh": "科幻作家法蘭克·赫伯特筆下的《沙丘》系列小說，描繪了一個禁止「思考機器」的宇宙觀，人類在與人工智能武器帶來的生存威脅對抗後，最終選擇全面禁用自動化作戰系統。此文藉此反思現實世界中自主武器及人工智能軍事應用日趨成熟的趨勢，呼籲二十一世紀的人類應正視AI武器化所帶來的潛在風險，並從虛構敘事中汲取教訓，認真思考相關監管議題。",
+    "category": "ai",
+    "score": 4,
+    "source": "Wired",
+    "source_url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+    "time_hkt": "18:05",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
