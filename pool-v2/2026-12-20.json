@@ -474,5 +474,19 @@
     "time_hkt": "12:05",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261220_035",
+    "date": "2026-12-20",
+    "headline_zh": "樹莓派改造舊 DVD 機化身媒體中心",
+    "headline_en": "You can turn your old DVD player into a media center using Raspberry Pi",
+    "summary_zh": "有創客分享DIY教學，利用樹莓派（Raspberry Pi）將舊有DVD播放機改造成媒體中心，讓已淘汰嘅實體播放設備重新發揮作用。此舉不但可延長電子產品嘅使用壽命，亦符合環保減廢概念。對於具備基本電子組裝能力嘅用戶而言，呢個項目門檻唔高，係一個有趣嘅家庭科技改造方案，值得科技愛好者參考嘗試。",
+    "category": "hardware",
+    "score": 4,
+    "source": "Engadget",
+    "source_url": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi/",
+    "time_hkt": "15:05",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
