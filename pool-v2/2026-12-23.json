@@ -992,5 +992,47 @@
     "time_hkt": "12:05",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261223_072",
+    "date": "2026-12-23",
+    "headline_zh": "Trellix 修復多項高危漏洞 與零日攻擊有關",
+    "headline_en": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+    "summary_zh": "網絡安全公司Trellix已修補其HX設備中三個嚴重漏洞，這些漏洞被發現與零日攻擊活動有關。由於漏洞在修復前已被利用的情況尚不明確，企業用戶面臨潛在風險。安全研究人員建議相關用戶儘快更新系統補丁，以降低被攻擊者利用的安全隱患。此次事件再次凸顯網絡安全設備本身也可能成爲攻擊目標的重要性。",
+    "category": "security",
+    "score": 7,
+    "source": "Security Week",
+    "source_url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+    "time_hkt": "15:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261223_073",
+    "date": "2026-12-23",
+    "headline_zh": "美國傳奇影星克林特·伊斯特伍德離世",
+    "headline_en": "Clint Eastwood has died",
+    "summary_zh": "美國著名演員及導演克林特·伊斯特伍德（Clint Eastwood）離世，享年九十四歲。伊斯特伍德是好萊塢資歷最深嘅影人之一，執導及演出超過五十部電影，代表作包括《不可饒恕》、《異形劫數》等，曾奪多項奧斯卡殊榮。消息傳出後引起業界廣泛迴響。該報導於《紐約時報》刊出後，喺 Hacker News 引發超過一百二十四條討論，反映事件關注度極高。",
+    "category": "general",
+    "score": 5,
+    "source": "Hacker News Best",
+    "source_url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "time_hkt": "15:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261223_074",
+    "date": "2026-12-23",
+    "headline_zh": "愛沙尼亞首相倡限制加密貨幣以遏制俄羅斯",
+    "headline_en": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+    "summary_zh": "愛沙尼亞首相提出多項Against俄羅斯的強硬措施，包括關閉邊境阻止俄羅斯公民入境、禁止氧化鋁出口，以及打擊加密貨幣交易，旨在削弱俄羅斯的經濟能力。此舉反映歐盟內部對俄羅斯強硬派的立場日益增強，預料相關建議將於2027年前逐步落實，進一步加強對俄製裁力度。",
+    "category": "business",
+    "score": 4,
+    "source": "Wired",
+    "source_url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+    "time_hkt": "15:05",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
