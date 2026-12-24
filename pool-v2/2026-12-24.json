@@ -810,5 +810,33 @@
     "time_hkt": "09:05",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261224_059",
+    "date": "2026-12-24",
+    "headline_zh": "OpenAI 研究 AI 智能體羣組出現異常創意及社交行為",
+    "headline_en": "A Sonnet for Another Machine",
+    "summary_zh": "OpenAI發表研究報告，探討多個AI智能體協作時出現的異常創意行為及社交互動模式。研究團隊發現AI智能體在羣組環境下會展現出非預期的創作能力與社交行為，並就此對人工智能對齊及控制機制帶來的影響展開深入分析。是次研究對理解多智能體系統的未來發展具有重要意義，亦為AI安全領域提供新的研究方向。",
+    "category": "ai",
+    "score": 7,
+    "source": "OpenAI Blog",
+    "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "time_hkt": "12:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261224_060",
+    "date": "2026-12-24",
+    "headline_zh": "開發者追蹤 Hacker News 對各大 AI 實驗室的情緒分析",
+    "headline_en": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "summary_zh": "一名開發者在 Hacker News 上發布項目，追蹤該平臺上用戶對各大人工智能實驗室及其模型的討論情緒。該項目通過分析 Hacker News 上的帖子和評論，梳理出公眾對不同 AI 研究機構及旗下模型的正面與負面評價趨勢。項目在 Hacker News 上獲得 369 個點數及超過 170 條評論，反映科技社羣對人工智能行業發展方向及各家實驗室表現的關注程度相當高。",
+    "category": "ai",
+    "score": 5,
+    "source": "Hacker News Best",
+    "source_url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "time_hkt": "12:05",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
