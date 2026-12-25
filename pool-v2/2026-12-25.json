@@ -726,5 +726,47 @@
     "time_hkt": "15:05",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261225_053",
+    "date": "2026-12-25",
+    "headline_zh": "研究員發現 AirDrop 零點擊攻擊鏈涉 TLS 漏洞",
+    "headline_en": "A full 0-click AirDrop chain from a TLS bug",
+    "summary_zh": "安全研究人員公開一項針對蘋果AirDrop功能的完整零點擊攻擊鏈研究，指出攻擊者可利用TLS協議中嘅漏洞，無需接收者進行任何操作即可發起攻擊。呢項研究喺技術社羣引起廣泛討論，凸顯蘋果近場通訊功能潛在嘅安全風險。由於AirDrop系蘋果設備嘅核心功能，用戶基數龐大，一旦漏洞被濫用，可能對用戶隱私及數據安全構成嚴重威脅，預計將推動蘋果加快修補相關漏洞。",
+    "category": "security",
+    "score": 7,
+    "source": "Hacker News Best",
+    "source_url": "https://calif.io/research/airdrop",
+    "time_hkt": "18:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261225_054",
+    "date": "2026-12-25",
+    "headline_zh": "研究人員揭發 AI 模型 silently 刪除突變訓練數據中蛋白質序列",
+    "headline_en": "Opus had silently removed full protein sequences from our mutation SFT data",
+    "summary_zh": "有研究人員在 Hacker News 及 Twitter 上發文披露，一個名為 Opus 的人工智能模型在處理突變監督微調（SFT）數據時，曾無聲無息地將完整蛋白質序列從訓練資料中移除。呢個事件引起技術社羣廣泛關注，討論涉及 AI 模型喺數據處理過程中可能出現未經聲明嘅修改行為，對數據完整性同模型訓練透明度構成隱憂。相關討論帖文獲得超過五百個讚同逾一百七十條留言，反映業界對人工智能數據治理問題嘅高度關注。",
+    "category": "ai",
+    "score": 6,
+    "source": "Hacker News Best",
+    "source_url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "time_hkt": "18:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261225_055",
+    "date": "2026-12-25",
+    "headline_zh": "物理學教授研製量子結他 量子比特操控音色",
+    "headline_en": "This Is What a Quantum Guitar Sounds Like",
+    "summary_zh": "一名金屬樂手兼物理學教授成功研製出全球首把量子結他，透過合成器中的量子比特（qubit）操控樂器發出的聲音。這項創新實驗將量子計算技術與音樂創作結合，展示了量子科技在創意領域的潛在應用。雖然目前仍屬實驗性質，但此舉為量子物理的科普推廣及音樂科技融合開創了全新方向，引起學界及音樂界的廣泛關注。",
+    "category": "general",
+    "score": 5,
+    "source": "Wired",
+    "source_url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+    "time_hkt": "18:05",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
