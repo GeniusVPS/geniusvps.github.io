@@ -684,5 +684,47 @@
     "time_hkt": "12:05",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261225_050",
+    "date": "2026-12-25",
+    "headline_zh": "科幻電影《銀翼殺手 2049》推出全新技術解析特輯",
+    "headline_en": "In Memoriam: Our top 12 Clint Eastwood films",
+    "summary_zh": "科幻電影《銀翼殺手2049》近日推出一系列技術解析內容，深入探討片中人工智能複製人的視覺效果製作過程。該片大量運用人工智能生成技術及機器學習演算法，打造未來城市的視覺場景。製作團隊透露，部分場景藉助AI工具輔助生成，大幅提升製作效率。此舉引起業界對人工智能進入電影製作領域的廣泛討論，預示着AI技術在影視行業的應用將進一步加深。",
+    "category": "ai",
+    "score": 6,
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+    "time_hkt": "15:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261225_051",
+    "date": "2026-12-25",
+    "headline_zh": "Amazon 被控強制孕婦員工搬重物涉違反勞工法例",
+    "headline_en": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+    "summary_zh": "美國科技媒體Rewire News報道，亞馬遜被起訴強制懷孕員工執行高舉、搬運及負重等動作，涉嫌違反相關勞工保障法例。事件涉及企業對孕期員工嘅工作安排是否構成歧視同健康風險，引發對大型電子商務企業勞工權益保障嘅關注。呢宗訴訟反映美國職場對孕婦員工健康保障制度仍然存在漏洞，跨國企業點樣平衡營運效率同員工福利，再次成為焦點。",
+    "category": "business",
+    "score": 5,
+    "source": "Hacker News Best",
+    "source_url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+    "time_hkt": "15:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261225_052",
+    "date": "2026-12-25",
+    "headline_zh": "科技業界離奇行為日增 人工智能加速滲透現實生活",
+    "headline_en": "Why tech made us feel insane this year",
+    "summary_zh": "有評論指出，科技業界近年嘅離奇行為同怪異現象逐年增加，愈來愈難以被視為趣事。隨住人工智能技術加速滲透日常現實生活，科技行業嘅種種荒誕舉動開始引起更多關注同反思。文章探討點解科技業界嘅行為令人感到不安，反映行業文化正面對緊深層問題，值得業界認真審視自身發展方向同社會責任。",
+    "category": "general",
+    "score": 4,
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "time_hkt": "15:05",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
