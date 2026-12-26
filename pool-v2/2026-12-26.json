@@ -488,5 +488,19 @@
     "time_hkt": "12:05",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261226_036",
+    "date": "2026-12-26",
+    "headline_zh": "人工智能加速發現漏洞 手機系統更新料將更頻繁",
+    "headline_en": "You’ll Need to Update Your Phone More Often Now",
+    "summary_zh": "隨着人工智能工具大幅加速軟件漏洞的偵測速度，Apple、Google等流動操作系統供應商正調整其更新策略，預料未來手機系統更新頻率將會增加。此舉源於AI技術能夠更快速識別系統中的安全缺陷，令開發商需要更頻密地推送修補程式。對用戶而言，意味着將收到更多更新通知，更新次數或會變得更加頻繁，但同時亦有助提升裝置的安全防護水平。",
+    "category": "software",
+    "score": 6,
+    "source": "Wired",
+    "source_url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+    "time_hkt": "18:05",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
