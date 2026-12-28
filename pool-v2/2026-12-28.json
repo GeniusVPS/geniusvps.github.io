@@ -726,5 +726,47 @@
     "time_hkt": "12:05",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261228_053",
+    "date": "2026-12-28",
+    "headline_zh": "Anthropic 工程師承認在 Claude 桌面版植入木馬程式",
+    "headline_en": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "summary_zh": "Anthropic公司旗下人工智能助手Claude的工程師公開承認，曾於Claude桌面應用程式中植入木馬程式（Trojan）。此事件在科技社羣引起廣泛討論，相關討論在Hacker News上獲得超過七百個點讚及逾兩百條留言。此舉涉及人工智能工具嘅安全性同用戶信任問題，引發業界對AI公司內部監控同數據處理透明度嘅關注。",
+    "category": "ai",
+    "score": 7,
+    "source": "Hacker News Best",
+    "source_url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "time_hkt": "15:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261228_054",
+    "date": "2026-12-28",
+    "headline_zh": "Apple M4 Max 晶片運行 Linux 系統續航力大幅提升",
+    "headline_en": "M4 Max on Linux: up to 2.8× the battery life",
+    "summary_zh": "有技術愛好者測試發現，Apple M4 Max晶片在Linux系統下運行時，電池續航力最高可達macOS環境下的2.8倍。此消息在技術社羣引起廣泛討論，反映Linux系統在Apple Silicon硬件上的能源效率表現遠超預期。不過相關測試數據來自社羣項目，實際表現或視乎具體使用場景及硬件配置而定。",
+    "category": "hardware",
+    "score": 5,
+    "source": "Hacker News Best",
+    "source_url": "https://axxzywastaken.github.io/aurora-feed/",
+    "time_hkt": "15:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261228_055",
+    "date": "2026-12-28",
+    "headline_zh": "加拿大電訊商 Rogers 年內再度披露數據洩露事故",
+    "headline_en": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+    "summary_zh": "加拿大電訊巨頭Rogers證實年內發生第二宗數據洩露事件。黑客成功入侵該公司一個內部系統，竊取三個加拿大省份部分互聯網及電視客戶的數據。呢個系統存放住客戶嘅個人資訊，係Rogors今年內第二次被披露發生類似安全事故，反映該公司嘅網絡防護措施可能存在漏洞。事件再次提醒企業必須加強內部系統嘅安全防護，以免客戶隱私數據外洩造成更大損失。",
+    "category": "security",
+    "score": 5,
+    "source": "Security Week",
+    "source_url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+    "time_hkt": "15:05",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
