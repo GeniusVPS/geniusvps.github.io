@@ -880,5 +880,61 @@
     "time_hkt": "09:05",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261229_064",
+    "date": "2026-12-29",
+    "headline_zh": "美國國防部將中國記憶體大廠長鑫存儲移出黑名單",
+    "headline_en": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+    "summary_zh": "美國國防部將中國記憶體製造商長鑫存儲（CXMT）從與中國軍方有關聯的企業黑名單中移除。長鑫存儲是中國重要的動態隨機存取記憶體生產商，此前因被認定與中國軍方存在關聯而受到制裁。是次移除黑名單舉動備受關注，據報導美國科技巨頭蘋果正考慮採用長鑫存儲的記憶體晶片。此舉或預示美國在對華科技限制政策上出現調整，對全球供應鏈格局具有一定影響。",
+    "category": "hardware",
+    "score": 7,
+    "source": "Engadget",
+    "source_url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+    "time_hkt": "12:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261229_065",
+    "date": "2026-12-29",
+    "headline_zh": "DeepSeek 工程師訪談揭示中國 AI 新創思維模式",
+    "headline_en": "The Mind of a DeepSeek Engineer",
+    "summary_zh": "一篇題為《DeepSeek工程師的思維方式》的專文在科技社羣引發熱議，於Hacker News上獲得超過三百四十個點讚及近兩百條評論。文章深入探討中國人工智能初創公司DeepSeek工程師的工作理念與技術思路，揭示該公司在短時間內引起國際關注背後的研發文化與思維方式。作為中國AI領域近年備受矚目的新創企業，DeepSeek的技術路線同人才策略一直係業界焦點，呢篇訪談為外界提供珍貴視角。",
+    "category": "ai",
+    "score": 6,
+    "source": "Hacker News Best",
+    "source_url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "time_hkt": "12:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261229_066",
+    "date": "2026-12-29",
+    "headline_zh": "流動電話套餐費用十年間不升反跌 與物價走勢對比鮮明",
+    "headline_en": "Here's how much a cell phone plan cost in 2016 vs 2026",
+    "summary_zh": "有分析指出，過去十年間各項生活開支普遍大幅上升，但流動電話套餐的月費價格卻逆市下降。對比二零一六年與二零二六年的電信市場數據，電話套餐費用呈現明顯回落趨勢，與通脹環境下其他商品和服務價格持續攀升形成鮮明對比。此現象反映電訊市場競爭激烈，運營商不斷推出低價計劃吸引客戶，令消費者實際通信開支有所減輕。",
+    "category": "network",
+    "score": 4,
+    "source": "Engadget",
+    "source_url": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/",
+    "time_hkt": "12:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261229_067",
+    "date": "2026-12-29",
+    "headline_zh": "VR 眼鏡、新 Xbox 及 116 吋電視等五款 gadgets 預計二〇二七年推出",
+    "headline_en": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+    "summary_zh": "有科技媒體預覽五款預計於二〇二七年登場的消費電子產品，涵蓋虛擬實境眼鏡、下一代Xbox遊戲主機以及一百一十六吋大屏幕電視等品類。文章同時分析多項業界預期中的重大發表，探討這些裝置為何有望成為下一代熱門科技產品，為消費者提供採購參考。惟目前各項產品細節尚未完全確認，實際規格與發佈日期仍有待官方公佈。",
+    "category": "gaming",
+    "score": 4,
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+    "time_hkt": "12:05",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
