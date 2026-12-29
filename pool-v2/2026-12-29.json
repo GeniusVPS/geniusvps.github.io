@@ -936,5 +936,61 @@
     "time_hkt": "12:05",
     "used_in_episodes": [],
     "verified": true
+  },
+  {
+    "id": "news_20261229_068",
+    "date": "2026-12-29",
+    "headline_zh": "PaperCut 修補七個零日漏洞 攻擊者已利用",
+    "headline_en": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+    "summary_zh": "企業打印管理軟件供應商PaperCut緊急推出修補程式，修復七個安全漏洞，其中部分屬零日漏洞。該公司警告，攻擊者已將多達四個漏洞組合利用，實現遠端代碼執行，對企業環境構成嚴重威脅。PaperCut軟件廣泛用於學校、政府機構及企業嘅打印管理系統，是次漏洞修補影響層面廣泛，建議相關用戶盡快更新版本，以防範潛在嘅遠端攻擊風險。",
+    "category": "security",
+    "score": 7,
+    "source": "Security Week",
+    "source_url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+    "time_hkt": "18:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261229_069",
+    "date": "2026-12-29",
+    "headline_zh": "工業自動化巨頭菲尼克斯電氣遭網絡攻擊 數據被竊",
+    "headline_en": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+    "summary_zh": "德國工業自動化企業菲尼克斯電氣（Phoenix Contact）遭遇網絡攻擊，黑客成功竊取公司內部數據。該公司其後主動將資訊科技系統離線，以防止攻擊進一步擴散。據瞭解，今次入侵行為疑似為勒索軟件攻擊作準備。菲尼克斯電氣是全球工業自動化領域的重要供應商，產品涵蓋連接器、電源及工業通訊設備，廣泛應用於製造業及基礎設施行業。事件詳細影響仍有待進一步確認。",
+    "category": "security",
+    "score": 7,
+    "source": "Security Week",
+    "source_url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+    "time_hkt": "18:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261229_070",
+    "date": "2026-12-29",
+    "headline_zh": "Claude 移除 fraud 檢測機制引發社羣熱議",
+    "headline_en": "Removing a fraud prevention test from Claude",
+    "summary_zh": "人工智能公司Anthropic旗下聊天機械人Claude previously設有一項fraud防範檢測功能，近日官方發佈文章解釋移除該機制嘅原因同詳情。呢項調整涉及AI模型點樣處理同防範欺詐相關請求，消息喺Hacker News引發廣泛討論，吸引超過五百個評分同近四百條留言。事件反映AI公司在安全防護同用戶體驗之間嘅取捨，業界對AI點樣平衡內容審核同功能完整性持續關注。",
+    "category": "ai",
+    "score": 6,
+    "source": "Hacker News Best",
+    "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "time_hkt": "18:05",
+    "used_in_episodes": [],
+    "verified": true
+  },
+  {
+    "id": "news_20261229_071",
+    "date": "2026-12-29",
+    "headline_zh": "2026 年最嚴重網絡攻擊事件盤點：AI 代理淪入侵工具",
+    "headline_en": "The Worst Hacks of 2026",
+    "summary_zh": "2026年網絡安全威脅持續升級，年度多宗重大駭客事件引發業界高度關注。據統計，人工智能代理（AI Agent）被惡意利用發動入侵成為新型攻擊手法，美國供水系統亦遭駭客 targeting 攻擊，威脅基礎設施安全。此外，智能家居裝置如雪櫃被入侵事件同樣引起討論。本文盤點本年度最嚴重嘅數碼威脅事件，涵蓋關鍵基礎設施、物聯網同人工智能等多個層面，提醒企業同市民提高警覺防範。",
+    "category": "security",
+    "score": 5,
+    "source": "Wired",
+    "source_url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+    "time_hkt": "18:05",
+    "used_in_episodes": [],
+    "verified": true
   }
 ]
